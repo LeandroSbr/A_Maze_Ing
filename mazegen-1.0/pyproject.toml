@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mazegen"
+authors = [
+    { name = "Marco \"marmoret\" Moretti", email = "marmoret@student.42firenze.it"},
+    { name = "Leandro \"lesbrocc\" Sbrocchi", email = "lesbrocc@student.42firenze.it"},
+	]
+version = "1.0.0"
+description = "A standalone maze generation and pathfinding library"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mazegen*"]

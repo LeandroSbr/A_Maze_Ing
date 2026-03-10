@@ -1,0 +1,6 @@
+flake8
+mypy
+colorama
+types-colorama
+wheel
+setuptools>=61

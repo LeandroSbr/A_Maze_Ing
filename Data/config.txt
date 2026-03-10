@@ -1,0 +1,51 @@
+# A-Maze-ing configuration file
+# Format: KEY=VALUE (one per line)
+
+# Maze dimensions (number of cells)
+# Minimum dimensions are 9x7 to accommodate the 7x5 logo and ensure connectivity
+# Maximum dimension are  45x23 (approsimately) to make sure to fit on screen or terminal window
+WIDTH=45
+HEIGHT=23
+
+# Entry and exit coordinates (x,y)
+# Coordinates are 0-indexed, with (0,0) being the bottom-left corner of the maze
+# Make sure the entry and exit points are within the maze dimensions and not on the same cell
+# Also make sure the entry and exit points are not on the logo 7x5 area or an error will be thrown
+ENTRY=1, 7
+EXIT=19, 17
+
+# Output filename
+OUTPUT_FILE=Data/Result.txt
+
+# Is the maze perfect? (true/false)
+PERFECT=true
+
+# Random seed (optional, 0 = random)
+SEED=0
+
+# Use this token to render the logo in the text file, leave blank for standard rendering
+LOGO_SPECIAL_TOKEN=@
+
+# Currently supports:
+# BLACK           = 30
+# RED             = 31
+# GREEN           = 32
+# YELLOW          = 33
+# BLUE            = 34
+# MAGENTA         = 35
+# CYAN            = 36
+# unsupported colors will fallback to white
+LOGO_COLOR=33
+
+# Set the starting point for drawing the logo, starting from the bottom left corner
+# the starting point is the top left corner of the logo, so the logo will be drawn to the right and down from that point
+# Keep in mind that the logo is 7x5, an invalid position will make the program throw an error
+
+# X should be between 1 and WIDTH - 8 (the logo is 7 characters wide and we need at least 1 cell of padding on the right)
+# Y should be between 5 and HEIGHT - 2 (the logo is 5 characters tall but we need at least 1 cell of padding on the top and bottom)
+# This is to ensure full connectivity of the maze, if the logo is too close to the edge it may create isolated sections that cannot be reached from the entry point
+LOGO_START_POINT_X=2
+LOGO_START_POINT_Y=5
+
+# True to render using Ascii, False to render using Mlx library
+USE_ASCII=true
